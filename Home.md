@@ -6,7 +6,7 @@
 - Dhruv Prabhu  
 
 ## Guide / Faculty
-(Add your faculty name here)
+Dr. Yogesh Jadhav
 
 ## Project Domain
 Artificial Intelligence, Computer Vision, Web Development
