@@ -1,9 +1,9 @@
 # Automated Vision-Based Attendance Monitoring System
 
 ## Team Members
-- Hryday Jain  
-- Ishtiyaq Noorani  
-- Dhruv Prabhu  
+- Hryday Jain - 2403782
+- Ishtiyaq Noorani - 2408912
+- Dhruv Prabhu - 2405376
 
 ## Guide / Faculty
 Dr. Yogesh Jadhav
@@ -22,7 +22,7 @@ Traditional attendance systems are inefficient, time-consuming, and prone to hum
 - Improve accuracy and reduce manual errors  
 - Enable real-time monitoring of attendance  
 - Maintain digital records for future reference  
-- Provide analytical insights such as attendance rate  
+- Provide analytical insights, such as attendance rate  
 
 ## Key Features
 - Real-time face detection and recognition  
